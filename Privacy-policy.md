@@ -1,0 +1,1 @@
+Google says I need a privacy policy. This app poses no risk to your privacy beyond the capabilities of the Google Play store.
